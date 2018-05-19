@@ -10,8 +10,8 @@ We provide here a list of websites with related information for geological mappi
 
 <table style="width:100%">
   <tr>
-    <th><a href="http://www.geo.utep.edu/pub/pavlis/digitalmappingwebpages/">Digital Mapping Webpages</a>  </th>
-    <th>Website to interchange information on digital mapping maintained by Terry Pavlis; Contains generic files for digital mapping as well as tutorials for basic digital mapping software</th> 
+    <td><a href="http://www.geo.utep.edu/pub/pavlis/digitalmappingwebpages/">Digital Mapping Webpages</a>  </td>
+    <td>Website to interchange information on digital mapping maintained by Terry Pavlis; Contains generic files for digital mapping as well as tutorials for basic digital mapping software</td> 
   </tr>
   <tr>
     <td><a href="http://www.geo.cornell.edu/geology/faculty/RWA/programs/stereonet-mobile.html">Stereonet</a> </td>
