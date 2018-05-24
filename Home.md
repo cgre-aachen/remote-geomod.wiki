@@ -21,21 +21,31 @@ We provide here a list of websites with related information for geological mappi
 ### Geological data sets
 
 <table style="width:100%">
-  <tr><a href="http://onegeology.org/">Globale dataset: One Geology</a></tr>
-<tr>An international initiative of geological surveys to make geoscience data accessible</tr>
+  <tr>
+<td><a href="http://onegeology.org/">Globale dataset: One Geology</a></td>
+<td>An international initiative of geological surveys to make geoscience data accessible</td>
+</tr>
 </table>
 
 In addition many countries include digital geological data on the websites of their geological surveys. Some websites with comprehensive data sets are given below. 
 
 <table style="width:100%">
-  <tr><a href="https://www.swisstopo.admin.ch/en/maps-data-online/maps-geodata-online.html">Swisstopo</a></tr>
-<tr>Switzerland</tr>
-<tr><a href="http://www.brgm.eu/discovering-geoscience/books-maps/digital-geological-maps">BRGM</a></tr>
-<tr>France</tr>
-<tr><a href="https://www.usgs.gov/products/maps/geologic-maps">USGS</a></tr>
-<tr>USA</tr>
-<tr><a href="https://serc.carleton.edu/research_education/geopad/thematic_data.html">SERC Carleton</a></tr>
-<tr>Thematic Maps on Geology and other topics hosted by SERC Carleton</tr>
+  <tr>
+<td><a href="https://www.swisstopo.admin.ch/en/maps-data-online/maps-geodata-online.html">Swisstopo</a></td>
+<td>Switzerland</td>
+</tr>
+<tr>
+<td><a href="http://www.brgm.eu/discovering-geoscience/books-maps/digital-geological-maps">BRGM</a></td>
+<td>France</td>
+</tr>
+<tr>
+<td><a href="https://www.usgs.gov/products/maps/geologic-maps">USGS</a></td>
+<td>USA</td>
+</tr>
+<tr>
+<td><a href="https://serc.carleton.edu/research_education/geopad/thematic_data.html">SERC Carleton</a></td>
+<td>Thematic Maps on Geology and other topics hosted by SERC Carleton</td>
+</tr>
 </table>
 
 
