@@ -29,7 +29,7 @@ We provide here a list of websites with related information for geological mappi
 
 In addition many countries include digital **geological data on the websites of their geological surveys**. Some websites with comprehensive data sets are given below. 
 
-<table style="width:100%">
+<table style="width:100%" table-layout="fixed">
   <tr>
 <td><a href="https://www.swisstopo.admin.ch/en/maps-data-online/maps-geodata-online.html">Swisstopo</a></td>
 <td>Switzerland</td>
