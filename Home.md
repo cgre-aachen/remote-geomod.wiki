@@ -27,7 +27,7 @@ We provide here a list of websites with related information for geological mappi
 </tr>
 </table>
 
-In addition many countries include digital geological data on the websites of their geological surveys. Some websites with comprehensive data sets are given below. 
+In addition many countries include digital **geological data on the websites of their geological surveys**. Some websites with comprehensive data sets are given below. 
 
 <table style="width:100%">
   <tr>
@@ -48,4 +48,22 @@ In addition many countries include digital geological data on the websites of th
 </tr>
 </table>
 
+### Topography
 
+A list of websites with topographic information:
+
+
+<table style="width:100%">
+  <tr>
+<td><a href="https://www.ngdc.noaa.gov/mgg/topo/topo.html">NOAA</a></td>
+<td>30-arc-second (1-km) gridded, quality-controlled global Digital Elevation Model hosted by the National Centers for Environmental Information (NOAA)</td>
+</tr>
+<tr>
+<td><a href="http://srtm.csi.cgiar.org>CIGAR</a></td>
+<td>CIGAR Consortium for spatial information</td>
+</tr>
+<tr>
+<td><a href="https://serc.carleton.edu/research_education/geopad/topographic_data.html">SERC Carleton</a></td>
+<td>Link collection to US national and global topographic data sets. Includes SRTM data</td>
+</tr>
+</table>
